@@ -37,7 +37,7 @@
 
  1. Clonez ou téléchargez ce dépôt sur votre machine :
     ```bash
-    git clone https://github.com/votre-nom/stellar-dodge.git
+    git clone https://github.com/T209995/stellar-dodge.git
 
 ## Déclaration d'utilisation de l'IA
 
